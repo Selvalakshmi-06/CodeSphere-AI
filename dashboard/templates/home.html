@@ -1,0 +1,428 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeSphere | AI Learning Academy</title>
+    <link rel="stylesheet" href="{% static 'dashboard/css/style.css' %}">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">C</div>
+            <h2>Code<span>Sphere</span></h2>
+        </div>
+
+        <p class="menu-heading">MENU</p>
+
+        <nav>
+            <a href="#" class="active">▦ &nbsp; Dashboard</a>
+            <a href="#courses">▤ &nbsp; Explore Courses</a>
+            <a href="#roadmap">⌘ &nbsp; Learning Roadmap</a>
+            <a href="#practice">⌨ &nbsp; Coding Practice</a>
+            <a href="#achievements">♛ &nbsp; Achievements</a>
+        </nav>
+
+        <p class="menu-heading learning-heading">MY LEARNING</p>
+
+        <nav>
+            <a href="#courses">◈ &nbsp; Artificial Intelligence</a>
+            <a href="#courses">◉ &nbsp; Machine Learning</a>
+            <a href="#courses">◇ &nbsp; Python Programming</a>
+            <a href="#courses">◎ &nbsp; Deep Learning</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="help-card">
+                <div>💡</div>
+                <h4>Need Help?</h4>
+                <p>Keep learning and growing every day.</p>
+                <a href="#courses">Explore learning →</a>
+            </div>
+            <a href="#settings">⚙ &nbsp; Settings</a>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP NAVIGATION -->
+        <header class="topbar">
+
+            <div>
+                <p class="breadcrumb">Learning Platform / Dashboard</p>
+                <h1>Dashboard</h1>
+            </div>
+
+            <div class="top-actions">
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="text" placeholder="Search courses...">
+                </div>
+
+                <button class="notification">♧</button>
+
+                <div class="profile">
+                    <div class="avatar">S</div>
+                    <div>
+                        <h4>Student</h4>
+                        <p>AI Learner</p>
+                    </div>
+                </div>
+            </div>
+
+        </header>
+
+        <!-- WELCOME BANNER -->
+        <section class="welcome">
+
+            <div class="welcome-content">
+                <span class="welcome-tag">YOUR LEARNING JOURNEY STARTS HERE</span>
+
+                <h2>Learn AI. Build the Future.</h2>
+
+                <p>
+                    Develop your skills in Artificial Intelligence,
+                    Machine Learning and modern technologies.
+                </p>
+
+                <a href="#courses" class="primary-btn">Explore Courses →</a>
+            </div>
+
+            <div class="welcome-art">
+                <div class="ai-circle">AI</div>
+                <span class="floating one">✦</span>
+                <span class="floating two">01</span>
+                <span class="floating three">✧</span>
+            </div>
+
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">▤</div>
+                <p>Enrolled Courses</p>
+                <h2>06</h2>
+                <small>Courses in progress</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">✓</div>
+                <p>Completed Lessons</p>
+                <h2>24</h2>
+                <small>Keep it up!</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✦</div>
+                <p>Total Experience</p>
+                <h2>850 XP</h2>
+                <small>Earn more XP</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon pink">♨</div>
+                <p>Learning Streak</p>
+                <h2>07 Days</h2>
+                <small>Consistency matters</small>
+            </div>
+
+        </section>
+
+        <!-- COURSES -->
+        <section class="courses-section" id="courses">
+
+            <div class="section-header">
+                <div>
+                    <p class="eyebrow">YOUR DEVELOPMENT</p>
+                    <h2>Explore Learning Paths</h2>
+                    <p class="section-description">
+                        Choose a course and start building your skills.
+                    </p>
+                </div>
+
+                <a href="#roadmap" class="view-link">View Roadmap →</a>
+            </div>
+
+            <div class="course-grid">
+
+                <!-- AI COURSE -->
+                <article class="course-card featured">
+                    <div class="course-top">
+                        <div class="course-icon ai-icon">✧</div>
+                        <span class="level beginner">BEGINNER</span>
+                    </div>
+
+                    <h3>Artificial Intelligence</h3>
+
+                    <p>
+                        Understand AI fundamentals and learn
+                        how intelligent systems work.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ 8 Modules</span>
+                        <span>▣ 40 Lessons</span>
+                    </div>
+
+                    <div class="progress-info">
+                        <span>Course progress</span>
+                        <strong>0%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div style="width: 0%"></div>
+                    </div>
+
+                    <a href="#roadmap" class="course-btn">Start Learning →</a>
+                </article>
+
+                <!-- ML COURSE -->
+                <article class="course-card">
+                    <div class="course-top">
+                        <div class="course-icon ml-icon">◈</div>
+                        <span class="level intermediate">INTERMEDIATE</span>
+                    </div>
+
+                    <h3>Machine Learning</h3>
+
+                    <p>
+                        Learn algorithms, model training,
+                        predictions and data analysis.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ 7 Modules</span>
+                        <span>▣ 35 Lessons</span>
+                    </div>
+
+                    <div class="progress-info">
+                        <span>Course progress</span>
+                        <strong>0%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div style="width: 0%"></div>
+                    </div>
+
+                    <a href="#roadmap" class="course-btn">Start Learning →</a>
+                </article>
+
+                <!-- PYTHON COURSE -->
+                <article class="course-card">
+                    <div class="course-top">
+                        <div class="course-icon python-icon">🐍</div>
+                        <span class="level beginner">BEGINNER</span>
+                    </div>
+
+                    <h3>Python Programming</h3>
+
+                    <p>
+                        Master Python from basics to advanced
+                        programming and projects.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ 10 Modules</span>
+                        <span>▣ 50 Lessons</span>
+                    </div>
+
+                    <div class="progress-info">
+                        <span>Course progress</span>
+                        <strong>0%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div style="width: 0%"></div>
+                    </div>
+
+                    <a href="#roadmap" class="course-btn">Start Learning →</a>
+                </article>
+
+                <!-- DEEP LEARNING -->
+                <article class="course-card">
+                    <div class="course-top">
+                        <div class="course-icon deep-icon">🧠</div>
+                        <span class="level advanced">ADVANCED</span>
+                    </div>
+
+                    <h3>Deep Learning</h3>
+
+                    <p>
+                        Explore neural networks, CNNs,
+                        computer vision and more.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ 8 Modules</span>
+                        <span>▣ 36 Lessons</span>
+                    </div>
+
+                    <div class="progress-info">
+                        <span>Course progress</span>
+                        <strong>0%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div style="width: 0%"></div>
+                    </div>
+
+                    <a href="#roadmap" class="course-btn">Start Learning →</a>
+                </article>
+
+                <!-- GENERATIVE AI -->
+                <article class="course-card">
+                    <div class="course-top">
+                        <div class="course-icon gen-icon">✦</div>
+                        <span class="level intermediate">INTERMEDIATE</span>
+                    </div>
+
+                    <h3>Generative AI & LLMs</h3>
+
+                    <p>
+                        Learn prompt engineering, LLMs
+                        and generative AI applications.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ 6 Modules</span>
+                        <span>▣ 30 Lessons</span>
+                    </div>
+
+                    <div class="progress-info">
+                        <span>Course progress</span>
+                        <strong>0%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div style="width: 0%"></div>
+                    </div>
+
+                    <a href="#roadmap" class="course-btn">Start Learning →</a>
+                </article>
+
+                <!-- WEB DEVELOPMENT -->
+                <article class="course-card">
+                    <div class="course-top">
+                        <div class="course-icon web-icon">🌐</div>
+                        <span class="level beginner">BEGINNER</span>
+                    </div>
+
+                    <h3>Web Development</h3>
+
+                    <p>
+                        Build responsive websites using
+                        HTML, CSS, JavaScript and Django.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ 9 Modules</span>
+                        <span>▣ 45 Lessons</span>
+                    </div>
+
+                    <div class="progress-info">
+                        <span>Course progress</span>
+                        <strong>0%</strong>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div style="width: 0%"></div>
+                    </div>
+
+                    <a href="#roadmap" class="course-btn">Start Learning →</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- AI ROADMAP -->
+        <section class="roadmap-section" id="roadmap">
+
+            <div class="section-header">
+                <div>
+                    <p class="eyebrow">YOUR AI JOURNEY</p>
+                    <h2>AI Learning Roadmap</h2>
+                    <p class="section-description">
+                        Follow these steps to become an AI developer.
+                    </p>
+                </div>
+            </div>
+
+            <div class="roadmap-list">
+
+                <div class="roadmap-item">
+                    <span class="step-number">01</span>
+                    <div>
+                        <h4>Introduction to Artificial Intelligence</h4>
+                        <p>Understand AI, its history and applications.</p>
+                    </div>
+                    <span class="step-status">Start here</span>
+                </div>
+
+                <div class="roadmap-item">
+                    <span class="step-number">02</span>
+                    <div>
+                        <h4>Python for AI</h4>
+                        <p>Learn Python, NumPy, Pandas and Matplotlib.</p>
+                    </div>
+                    <span class="step-status">Upcoming</span>
+                </div>
+
+                <div class="roadmap-item">
+                    <span class="step-number">03</span>
+                    <div>
+                        <h4>Mathematics for Machine Learning</h4>
+                        <p>Learn statistics, probability and linear algebra.</p>
+                    </div>
+                    <span class="step-status">Upcoming</span>
+                </div>
+
+                <div class="roadmap-item">
+                    <span class="step-number">04</span>
+                    <div>
+                        <h4>Machine Learning Algorithms</h4>
+                        <p>Explore regression, classification and clustering.</p>
+                    </div>
+                    <span class="step-status">Upcoming</span>
+                </div>
+
+                <div class="roadmap-item">
+                    <span class="step-number">05</span>
+                    <div>
+                        <h4>Deep Learning and Neural Networks</h4>
+                        <p>Understand ANN, CNN and model training.</p>
+                    </div>
+                    <span class="step-status">Upcoming</span>
+                </div>
+
+                <div class="roadmap-item">
+                    <span class="step-number">06</span>
+                    <div>
+                        <h4>Generative AI and Real-World Projects</h4>
+                        <p>Build practical AI applications and projects.</p>
+                    </div>
+                    <span class="step-status">Upcoming</span>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 CodeSphere Academy. Learn. Code. Build.</p>
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>
